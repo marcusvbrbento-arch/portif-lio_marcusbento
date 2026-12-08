@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio | Barbearia</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; background: #111; color: #fff; }
+    header {
+      background: #080808; padding: 22px 8%; display: flex;
+      justify-content: space-between; align-items: center;
+      border-bottom: 1px solid #b68b45;
+    }
+    .logo { color: #d6ad62; font-size: 25px; font-weight: bold; }
+    nav a { color: white; text-decoration: none; margin-left: 22px; transition: .3s; }
+    nav a:hover { color: #d6ad62; }
+    .inicio {
+      min-height: 82vh; display: flex; align-items: center;
+      justify-content: space-between; gap: 45px; padding: 65px 10%;
+      background: linear-gradient(100deg, #111, #252525);
+    }
+    .inicio-texto { max-width: 570px; }
+    .inicio h3 { color: #d6ad62; letter-spacing: 3px; margin-bottom: 15px; }
+    .inicio h1 { font-size: clamp(36px, 5vw, 54px); margin-bottom: 20px; }
+    p { color: #ccc; line-height: 1.8; }
+    .foto {
+      width: 300px; height: 390px; object-fit: cover;
+      object-position: center 25%; border: 3px solid #d6ad62;
+      border-radius: 16px; box-shadow: 0 12px 35px #0009;
+    }
+    .botao {
+      display: inline-block; margin-top: 25px; padding: 14px 28px;
+      background: #d6ad62; color: #111; text-decoration: none;
+      border-radius: 5px; font-weight: bold; transition: .3s;
+    }
+    .botao:hover { background: white; transform: translateY(-3px); }
+    section { padding: 75px 10%; text-align: center; }
+    section h2 { color: #d6ad62; font-size: 34px; margin-bottom: 25px; }
+    section > p { max-width: 850px; margin: auto; }
+    .cards, .galeria {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 22px; margin-top: 38px;
+    }
+    .card {
+      background: #222; padding: 30px 24px; width: 260px;
+      border-radius: 12px; border: 1px solid #444; transition: .3s;
+    }
+    .card:hover { transform: translateY(-8px); border-color: #d6ad62; }
+    .card h3 { color: #d6ad62; margin-bottom: 14px; }
+    .galeria img {
+      width: 280px; height: 210px; object-fit: cover;
+      border-radius: 10px; border: 2px solid #d6ad62;
+    }
+    .futuro { background: #1c1c1c; }
+    footer {
+      background: #080808; padding: 28px; text-align: center;
+      border-top: 1px solid #d6ad62;
+    }
+    footer span { color: #d6ad62; }
+    @media (max-width: 750px) {
+      header { flex-direction: column; gap: 18px; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+      nav a { margin: 0; }
+      .inicio { flex-direction: column-reverse; text-align: center; }
+      .foto { width: min(280px, 85vw); height: 340px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">BARBER STYLE</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#projeto">Projeto</a>
+      <a href="#futuro">Meu futuro</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="inicio" id="inicio">
+      <div class="inicio-texto">
+        <h3>MEU PORTFÓLIO PESSOAL</h3>
+        <h1>Olá, eu sou Marcus!</h1>
+        <p>
+          Tenho 16 anos, sou estudante do Instituto Federal de Minas Gerais (IFMG)
+          e curso Técnico em Informática. Atualmente estou aprendendo Desenvolvimento
+          Web e criando este site com o tema barbearia, uma área profissional que
+          pretendo seguir no futuro.
+        </p>
+        <a href="#sobre" class="botao">Conheça minha história</a>
+      </div>
+      <img src="imnagem.jpg" alt="Foto pessoal de Marcus" class="foto">
+    </div>
+
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>
+        Sou estudante do IFMG e estou cursando Técnico em Informática. Gosto de
+        aprender coisas novas, desenvolver minhas habilidades e construir meu
+        futuro profissional. Na matéria de Desenvolvimento Web, estou aprendendo
+        a criar páginas utilizando HTML e CSS.
+      </p>
+    </section>
+
+    <section id="projeto">
+      <h2>Meu projeto: Barbearia</h2>
+      <p>
+        Escolhi o tema barbearia porque é uma área que desperta meu interesse e
+        que pretendo seguir profissionalmente. A proposta deste site é apresentar
+        o universo das barbearias, seus estilos, cortes de cabelo e serviços,
+        aplicando os conhecimentos que estou adquirindo no curso.
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>Cortes de cabelo</h3>
+          <p>Estilos e tendências do universo das barbearias.</p>
+        </div>
+        <div class="card">
+          <h3>Barba</h3>
+          <p>Cuidados, estilos e acabamento profissional.</p>
+        </div>
+        <div class="card">
+          <h3>Estilo</h3>
+          <p>Personalidade, criatividade e identidade.</p>
+        </div>
+      </div>
+      <div class="galeria">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80" alt="Interior de barbearia">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80" alt="Corte de cabelo em barbearia">
+        <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=700&q=80" alt="Ambiente de barbearia">
+      </div>
+    </section>
+
+    <section class="futuro" id="futuro">
+      <h2>Meus objetivos profissionais</h2>
+      <p>
+        A barbearia é uma área que pretendo seguir no futuro. Quero aprender cada
+        vez mais, desenvolver minhas habilidades e conquistar meu espaço nesse
+        mercado. Meu objetivo é crescer profissionalmente e, quem sabe, ter minha
+        própria barbearia. Também quero usar os conhecimentos de informática e
+        tecnologia para ajudar no desenvolvimento do meu futuro negócio.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por <span>Marcus</span></p>
+    <p>IFMG | Técnico em Informática</p>
+    <p>Projeto de Desenvolvimento Web - 2026</p>
+  </footer>
+</body>
+</html>
